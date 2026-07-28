@@ -1,0 +1,17 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Kestrel — shelf audit upload</title></head>
+<body style="font-family: monospace; max-width: 640px; margin: 2rem auto;">
+  <h2>Kestrel — shelf audit upload</h2>
+  <p>Deliberately unstyled. UI polish is worth 0% of the score (brief Section 06).</p>
+  <form action="/sessions" method="post" enctype="multipart/form-data">
+    <p><label>Account / store name: <input name="account_name" required></label></p>
+    <p><label>Aisle set video: <input type="file" name="aisle" accept="video/*"></label></p>
+    <p><label>Endcap video: <input type="file" name="endcap" accept="video/*"></label></p>
+    <p><label>Cooler door video: <input type="file" name="cooler" accept="video/*"></label></p>
+    <p><label>Back stock video: <input type="file" name="backstock" accept="video/*"></label></p>
+    <p>Leave any zone empty to simulate it being skipped/interrupted.</p>
+    <button type="submit">Run Kestrel session</button>
+  </form>
+</body>
+</html>

@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+storage/
+.DS_Store
+
+# Note: tests/videos/*.mp4|.mov ARE tracked on purpose — the brief asks for
+# "a few of the actual test videos you ran against," so the real footage
+# belongs in the repo, not excluded here.
